@@ -1,15 +1,16 @@
 ---
-title: 腾讯云国际站推广专场 - 境外服务器、跨境出海与 AI 办公入口
+lang: en
+title: Tencent Cloud Deals Hub - Servers, Cross-Border, AI Office and Global Links
 top: 3
 date: 2026-09-17 20:15:00
 descriptionHTML: '
-<span style="color:var(--description-font-color);">海外用户专用的腾讯云国际站入口合集：境外 Lighthouse 服务器、CVM、EdgeOne、COS，以及英文版页面导航。</span>
+<span style="color:var(--description-font-color);">Every Tencent Cloud International promotion link I currently use, in one page: Lighthouse servers from $1.68/mo, CVM, EdgeOne, COS, WorkBuddy and TokenHub.</span>
 '
 tags:
-  - 腾讯云
-  - 国际站
-  - 云服务器
-  - 广告
+  - Tencent Cloud
+  - Cloud Server
+  - Cross-Border
+  - Ads
 sidebar: true
 readingTime: true
 hiddenCover: false
@@ -20,67 +21,65 @@ recommend: true
 publish: true
 ---
 
-# 腾讯云国际站推广专场
+# Tencent Cloud Deals Hub
 
 ####
 
-##### 写在前面：
+##### Before we start
 
 ####
 
-&emsp;&emsp;<span style="font-size:0.9em; color:#1976d2;">这一页是给海外用户的版本。如果你人在境外、公司注册在海外，或者业务主要面向海外市场，用腾讯云国内站会卡在实名认证、支付方式和节点选择上，所以这里只收<strong>腾讯云国际站（Tencent Cloud International）</strong>的入口。英文读者可以看 <a href="/en/sop/intl/tencent-cloud.html">English version</a>。</span>
+&emsp;&emsp;<span style="font-size:0.9em; color:#1976d2;">This page collects my Tencent Cloud International promotion links. If you are reading this from outside mainland China, or your business serves overseas users, the International site of Tencent Cloud is the one you want — and this page collects every link I currently promote in one place.</span>
 
-&emsp;&emsp;所有链接都是我的推广链接，下单价格与官网一致，我会获得少量返佣。
+&emsp;&emsp;All links here are my own referral links. The price you pay is the same as on the official site, and I get a small commission.
+
+<a href="https://curl.qcloud.com/17EgO09R" rel="nofollow sponsored noopener" target="_blank"><img src="/15/cps-cover.png" alt="Tencent Cloud hot products" /></a>
 
 <div align="center">
 
-## 一、热门产品：境外服务器一台起
+## 1. Hot Products Zone
 
 </div>
 
-<a href="https://curl.qcloud.com/17EgO09R" rel="nofollow sponsored noopener" target="_blank"><img src="/15/cps-cover.png" alt="腾讯云国际站热门产品" /></a>
+&emsp;&emsp;This is the main page if you simply want "are the cloud servers, databases, COS and CDN cheaper right now". It is a Tencent Cloud campaign page, so pick what you actually need:
 
-&emsp;&emsp;这是国际站最划算的一个入口，新用户和长期用户都能用：
-
-- <span style="color:#d32f2f;font-weight:bold;">轻量应用服务器 $1.68/月</span>：2核2G，新加坡、硅谷、法兰克福、首尔、东京、雅加达、弗吉尼亚都有节点
-- **年付 $10.08**：同样的 2核2G，适合搭博客、小站、机器人、代理
-- **第九代 AMD 实例**：跑正式业务比轻量更稳
-- **EdgeOne**：CDN、DDoS 防护、边缘安全，一套搞定
-- **COS 对象存储**：按量计费，新用户有免费额度
-
-####
-
-<div align="center">
-
-<a href="https://curl.qcloud.com/17EgO09R" rel="nofollow sponsored noopener" target="_blank" style="display:inline-block;padding:8px 28px;background:#ff6d00;color:#fff;border-radius:4px;font-weight:bold;text-decoration:none;">打开热门产品专区</a>
-
-</div>
+- **Lighthouse light servers** — from $1.68/month, $10.08/year for new users, available in Singapore, Silicon Valley, Frankfurt, Seoul, Tokyo, Jakarta and Virginia
+- **9th-gen AMD instances** — stable compute for finance, rendering and gaming workloads
+- **EdgeOne** — CDN, DDoS protection and edge security in one product
+- **COS object storage** — pay-as-you-go, with new users getting free trial quotas
+- **Free trials** — 30+ products available for new accounts
 
 ####
 
 <div align="center">
 
-## 二、促销中心：全部活动一览
+<a href="https://curl.qcloud.com/17EgO09R" rel="nofollow sponsored noopener" target="_blank" style="display:inline-block;padding:8px 28px;background:#ff6d00;color:#fff;border-radius:4px;font-weight:bold;text-decoration:none;">Open the Hot Products Zone</a>
 
 </div>
 
-<a href="https://curl.qcloud.com/TWDo85Sa" rel="nofollow sponsored noopener" target="_blank"><img src="/15/cps-cover.png" alt="腾讯云国际站促销中心" /></a>
+####
 
-&emsp;&emsp;如果你想一次看全国际站正在跑的活动，直接看这一页：
+<div align="center">
 
-| 活动 | 内容 | 适合 |
+## 2. Promotion Center
+
+</div>
+
+&emsp;&emsp;If you want the full picture — every campaign the International site is running right now — this is the page:
+
+| Offer | What it is | Who it is for |
 |---|---|---|
-| 轻量服务器 $1.68/月 | 7 个地域可选 | 小项目、博客、代理 |
-| 轻量服务器 $10.08/年 | 年付新用户专享 | 想锁死成本 |
-| 第九代 AMD 服务器 | 生产环境用 | 跑真实流量的小团队 |
-| 开发者代金券 | 最高 $610 | 首次购买 |
-| WorkBuddy + TokenHub + COS 向量桶 | AI 办公 + 模型额度 + 向量存储 | 做 AI 应用的团队 |
+| Lighthouse from $1.68/mo | Light server bundles in 7 regions | Small projects, blogs, proxies, bots |
+| Lighthouse from $10.08/yr | Yearly new-user bundle | Anyone who wants a fixed yearly price |
+| 9th-gen AMD servers | Stable compute for production | Small teams running real traffic |
+| Developer coupons up to $610 | Coupons for new accounts | First-time buyers |
+| WorkBuddy + TokenHub + COS vector bucket | AI office + model tokens + vector storage | Teams building with AI |
 
 ####
 
 <div align="center">
 
-<a href="https://curl.qcloud.com/TWDo85Sa" rel="nofollow sponsored noopener" target="_blank" style="display:inline-block;padding:8px 28px;background:#1976d2;color:#fff;border-radius:4px;font-weight:bold;text-decoration:none;">打开促销中心</a>
+<a href="https://curl.qcloud.com/TWDo85Sa" rel="nofollow sponsored noopener" target="_blank" style="display:inline-block;padding:8px 28px;background:#1976d2;color:#fff;border-radius:4px;font-weight:bold;text-decoration:none;">Open the Promotion Center</a>
 
 </div>
 
@@ -88,41 +87,41 @@ publish: true
 
 <div align="center">
 
-## 三、为什么用国际站
+## 3. Why the International Site
 
 </div>
 
-&emsp;&emsp;<span style="color:#43a047;">账号、支付、节点这三样，是国际站和国内站最实际的区别。</span>
+&emsp;&emsp;People often ask why I keep pointing international readers to `tencentcloud.com` instead of `cloud.tencent.com`. The short answer is that the two are separate products with separate accounts:
 
-- **注册**：国际站支持海外手机号和邮箱，不用国内身份证
-- **支付**：支持国际信用卡、PayPal，美元计费
-- **节点**：新加坡、硅谷、法兰克福、首尔、东京、雅加达、弗吉尼亚，按市场就近选
-- **文档与客服**：英文文档、英文支持入口
+- **Sign-up**: the International site accepts overseas phone numbers and email, no mainland ID required
+- **Payment**: international cards and PayPal are supported, billed in USD
+- **Regions**: Lighthouse and CVM nodes are placed for APAC, Europe and North America traffic
+- **Support**: English documentation and an English support path
 
-&emsp;&emsp;如果你的业务在国内，那就继续用国内站，活动、合规和支付流程都是围绕国内业务设计的。两个站的账号和活动互相独立，不要在一边找另一边的优惠。
+&emsp;&emsp;<span style="color:#43a047;">If your users, your team and your bank account are outside mainland China, the International site removes almost all of the friction.</span> If you are running a mainland business, stay on the domestic site — the campaigns, compliance and payment flow are built for that.
 
 <div align="center">
 
-## 四、我的购买顺序
+## 4. How I Would Buy
 
 </div>
 
-1. **博客、小站、代理**：先上轻量 2核2G，年付最省心
-2. **跨境店铺、独立站**：优先看地域，节点离市场越近越好，固定独立 IP 比多核更关键
-3. **长期跑的 API、定时任务**：选年付或长期档，不要一年一续
-4. **团队日常在用 AI**：先试 WorkBuddy，再考虑团队版
+&emsp;&emsp;Based on what I actually run, my order of operations looks like this:
+
+1. **Blog or small static site** — Lighthouse 2c2g first, on a yearly bundle; only move up if traffic really grows
+2. **Cross-border stores or independent site** — the region matters more than the spec: pick the node closest to your market and keep a dedicated IP
+3. **Long-running API or scheduled jobs** — take the long-term offer, not year-by-year renewals
+4. **Teams that live in AI daily** — try WorkBuddy first, then consider the team edition
 
 <div align="center">
 
-#### <span style="color: #d32f2f;">下单之前</span>
+#### <span style="color: #d32f2f;">One last note</span>
 
 </div>
 
-&emsp;&emsp;活动价格和库存会变，下单前再去活动页确认当前价格和你的新用户资格。新用户价通常限购一次，别指望一个账号把优惠全领一遍。
+&emsp;&emsp;Promotion prices and rules change. Before you check out, open the campaign page once more and confirm the current price and whether your account qualifies for the new-user offer. New-user prices are usually limited to one purchase, so do not expect to stack every discount on one account.
 
-&emsp;&emsp;<span style="font-size:0.85em;">完整入口：<a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=5fac343bfcc4f926c4d1fd9d87cf5965" rel="nofollow sponsored noopener" target="_blank">热门产品</a> ｜ <a href="https://www.tencentcloud.com/act/pro/promo?intl_cps_key=5fac343bfcc4f926c4d1fd9d87cf5965" rel="nofollow sponsored noopener" target="_blank">促销中心</a> ｜ <a href="/en/sop/intl/tencent-cloud.html">English version</a></span>
-
-> [!TIP] 相关资料
-> [1] [腾讯云国际站热门产品](https://www.tencentcloud.com/act/pro/cps)  
-> [2] [腾讯云国际站促销中心](https://www.tencentcloud.com/act/pro/promo)  
-> [3] [腾讯云文档中心](https://www.tencentcloud.com/document)
+> [!TIP] Related links
+> [1] [Tencent Cloud — Hot Products Zone](https://www.tencentcloud.com/act/pro/cps)\
+> [2] [Tencent Cloud — Promotion Center](https://www.tencentcloud.com/act/pro/promo)\
+> [3] [Tencent Cloud documentation](https://www.tencentcloud.com/document)

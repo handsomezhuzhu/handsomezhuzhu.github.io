@@ -1,111 +1,102 @@
 ---
-title: 海外做独立站和跨境店铺，境外服务器该选哪里
-top: 4
-date: 2026-06-23 19:10:00
+lang: en
+title: Lighthouse for Cross-Border Sellers - Why the IP and Region Matter More Than the Spec
+top: 0
+date: 2026-08-26 21:40:00
 descriptionHTML: '
-<span style="color:var(--description-font-color);">人在海外、做多店铺管理或独立站，为什么我更推荐腾讯云国际站的 Lighthouse：独立 IP、就近节点、开箱即用。</span>
+<span style="color:var(--description-font-color);">Multi-store management, cross-border browsers and independent stores: why I pick Tencent Cloud Lighthouse, and what a $1.68/month starter actually gets you.</span>
 '
 tags:
-  - 腾讯云
-  - 国际站
+  - Tencent Cloud
   - Lighthouse
-  - 跨境电商
-  - 广告
+  - Cross-Border
+  - Ads
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/rhino-cover.png
-sticky: 95
+sticky: 0
 hidden: false
 recommend: true
 publish: true
 ---
 
-# 海外做独立站和跨境店铺，境外服务器该选哪里
+# Lighthouse for Cross-Border Sellers
 
 ####
 
-##### 写在前面：
+##### Before we start
 
 ####
 
-&emsp;&emsp;<span style="font-size:0.9em; color:#1976d2;">这篇写给在海外做跨境电商的人。国内站那套“跨境电商认证专区”需要国内实名和人民币支付，海外用户用起来会绕一大圈，所以这里只讨论腾讯云国际站的方案。英文版见 <a href="/en/sop/intl/tencent-lighthouse.html">English version</a>。</span>
+&emsp;&emsp;<span style="font-size:0.9em; color:#1976d2;">If you have ever bought a cheap VPS for store management, you already know the drill: the panel says "Hong Kong IP", the benchmark looks fine, and the moment you log in you get a risk warning. This post is about what I check before buying a server for cross-border work.</span>
 
-<a href="https://curl.qcloud.com/TWDo85Sa" rel="nofollow sponsored noopener" target="_blank"><img src="/15/rhino-cover.png" alt="腾讯云 Lighthouse 跨境业务" /></a>
-
-<div align="center">
-
-## 壹 · 我踩过的三个坑
-
-</div>
-
-&emsp;&emsp;早年给店铺管理买过便宜 VPS，问题很统一：
-
-| 问题 | 后果 |
-|---|---|
-| 共享 IP / NAT IP | 邻居违规，我的账号跟着被风控 |
-| 带宽只有 3～5 Mbps | 远程桌面和跨境浏览器卡到没法用 |
-| 节点离市场远 | 后台操作延迟高，独立站访客加载慢 |
-
-&emsp;&emsp;后来我把需求重新排了一遍，配置（几核几G）反而排到最后。<span style="color:#43a047;">干净的独立 IP、离市场近的节点、够用的带宽，这三样才是跨境的命门。</span>
+<a href="https://curl.qcloud.com/17EgO09R" rel="nofollow sponsored noopener" target="_blank"><img src="/15/rhino-cover.png" alt="Tencent Cloud Lighthouse for cross-border business" /></a>
 
 <div align="center">
 
-## 贰 · 为什么选国际站的 Lighthouse
+## 1. What Actually Bites You
 
 </div>
 
-&emsp;&emsp;腾讯云国际站的 Lighthouse 轻量应用服务器，正好把这三点覆盖了：
+&emsp;&emsp;The CPU and RAM are the last thing to worry about. The real requirements for cross-border operations look like this:
 
-- **免费独立公网 IP**：不是和陌生人共享的 NAT 地址
-- **7 个海外地域**：新加坡、硅谷、法兰克福、首尔、东京、雅加达、弗吉尼亚，按市场就近部署
-- **最高 50 Mbps 带宽**：远程桌面加几个浏览器窗口不卡
-- **$1.68/月起**：新用户首单价格，年付 $10.08
-
-&emsp;&emsp;<span style="color:#1976d2;">对做店铺管理的人来说，独立 IP 本身就是最大的价值</span>，其余只是选地域和别买超配。
+| Requirement | Why it matters | The usual trap |
+|---|---|---|
+| A clean, dedicated, fixed public IP | Keeps your account environment separate from visitors | Shared NAT IPs — one bad neighbour and you are flagged too |
+| Bandwidth and latency | Remote desktop, cross-border browsers and back-office work all need to feel smooth | Cheap machines are capped at 3–5 Mbps, which dies with a few tabs open |
+| A region close to your market | Lower latency, and a better fit for platform expectations | Only a US node while you sell into Southeast Asia |
+| Multi-store quota | Several isolated environments under one account | Limits of 1–2 servers per account, so you cannot scale |
+| A painless deployment | WordPress + WooCommerce should just work | Hand-building the stack: certificates, database, payment plugins one by one |
 
 <div align="center">
 
-## 叁 · 独立站怎么搭
+## 2. Why I Ended Up on Lighthouse
 
 </div>
 
-&emsp;&emsp;如果你被平台政策逼着转独立站，Lighthouse 可以直接上 WordPress 应用镜像，配合 WooCommerce 就是一套完整电商系统，没有平台抽佣，店铺和数据都归自己。
+&emsp;&emsp;Tencent Cloud Lighthouse is a light application server — the "works out of the box, cheap to run" tier. For overseas use it sits in seven regions: Singapore, Silicon Valley, Frankfurt, Seoul, Tokyo, Jakarta and Virginia.
 
-&emsp;&emsp;我的建议是从最小规格起步，先把站跑起来，等有了真实流量再升级。还没上线的站不需要大机器。
+&emsp;&emsp;Three things make it a good fit for store management:
+
+- **A free dedicated public IP** — not a NAT address shared with strangers
+- **Up to 50 Mbps bandwidth on the larger bundles** — enough for a remote desktop and several browser windows
+- **A starter bundle at $1.68/month** ($10.08/year for new users) — enough to run store management or a small bot
+
+&emsp;&emsp;<span style="color:#43a047;">For most store managers the dedicated IP is the whole point.</span> The rest is a matter of picking the right region and not buying more machine than you need.
 
 <div align="center">
 
-## 肆 · 怎么选
+## 3. Staging an Independent Store
 
 </div>
 
-1. **只做店铺管理或跨境浏览器**：2核2G 够用，重点看带宽和 IP
-2. **独立站刚起步**：用 WordPress 镜像先跑通，别自己从 LNMP 搭
-3. **多店铺多市场**：按地域分开部署，不要让所有店挤在一个 IP 段
-4. **流量起来之后**：再加 CVM、CDN、COS，同账号内网直连
+&emsp;&emsp;If platform policies are pushing you toward your own store, the Lighthouse bundles come with WordPress application images and WooCommerce. You get a complete e-commerce stack in one click, without paying a marketplace commission — you only pay for the server.
 
-####
+&emsp;&emsp;My advice is to start with the starter bundle, get the store live, and only resize once you know what traffic looks like. A store that has never been live does not need a big instance.
 
 <div align="center">
 
-<a href="https://curl.qcloud.com/17EgO09R" rel="nofollow sponsored noopener" target="_blank" style="display:inline-block;padding:10px 36px;background:#1976d2;color:#fff;border-radius:6px;font-size:1.05em;font-weight:bold;text-decoration:none;">查看国际站 Lighthouse 优惠</a>
+## 4. How I Would Choose
 
 </div>
 
-####
-
-&emsp;&emsp;<span style="font-size:0.85em;">全部国际站入口见[《腾讯云国际站推广专场》](/sop/ads/tencent-cloud.html)，英文版见 <a href="/en/sop/intl/tencent-lighthouse.html">English version</a>。</span>
+1. **Store management or cross-border browser only** — 2c2g is plenty; optimise for bandwidth and IP clarity
+2. **A brand-new independent store** — use the WordPress + WooCommerce image first, then tune
+3. **Multiple stores and regions** — spread them across regions so they do not share one IP range
+4. **Once traffic grows** — add CVM, CDN and COS from the same account, and connect them over the private network
 
 <div align="center">
 
-#### <span style="color: #43a047;">最后一句</span>
+#### <span style="color: #43a047;">One last note</span>
 
 </div>
 
-&emsp;&emsp;跨境选服务器，先问三件事：IP 是不是独立干净的、节点离市场近不近、带宽够开几个后台。想清楚这三点，再去比较配置，就不会被“跑分漂亮、一用就卡”的机器坑第二次。
+&emsp;&emsp;For cross-border work, ask three questions before you look at the spec sheet: is the IP dedicated and clean, is the region close to your market, and is the bandwidth enough for the number of windows you keep open. Get those three right and most of the "great benchmark, terrible in practice" machines disappear on their own.
 
-> [!TIP] 相关资料
-> [1] [腾讯云国际站热门产品](https://www.tencentcloud.com/act/pro/cps)  
-> [2] [腾讯云国际站促销中心](https://www.tencentcloud.com/act/pro/promo)  
-> [3] [Lighthouse 文档](https://www.tencentcloud.com/document/product/1207)
+&emsp;&emsp;<span style="font-size:0.85em;">For the full list of international links, see the [Tencent Cloud Deals Hub](/sop/ads/tencent-cloud.html).</span>
+
+> [!TIP] Related links
+> [1] [Tencent Cloud — Hot Products Zone](https://www.tencentcloud.com/act/pro/cps)\
+> [2] [Tencent Cloud — Promotion Center](https://www.tencentcloud.com/act/pro/promo)\
+> [3] [Lighthouse documentation](https://www.tencentcloud.com/document/product/1207)

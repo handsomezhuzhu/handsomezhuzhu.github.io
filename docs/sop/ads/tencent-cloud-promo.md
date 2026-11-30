@@ -1,16 +1,16 @@
 ---
-title: 海外第一次买云服务器，我会怎么花第一笔预算
+lang: en
+title: Tencent Cloud Promotion Center - How to Pick a Bundle Without Overspending
 top: 0
-date: 2026-08-26 21:40:00
+date: 2026-06-23 19:10:00
 descriptionHTML: '
-<span style="color:var(--description-font-color);">国际站新用户 $1.68/月的轻量、$610 代金券、第九代 AMD 实例，一笔预算该先花在哪。</span>
+<span style="color:var(--description-font-color);">New-user Lighthouse from $1.68/month, 9th-gen AMD servers, $610 in coupons: how I would spend a first budget on Tencent Cloud International.</span>
 '
 tags:
-  - 腾讯云
-  - 国际站
-  - 云服务器
-  - 推广
-  - 广告
+  - Tencent Cloud
+  - Cloud Server
+  - Promotion
+  - Ads
 sidebar: true
 readingTime: true
 hiddenCover: false
@@ -21,80 +21,96 @@ recommend: true
 publish: true
 ---
 
-# 海外第一次买云服务器，我会怎么花第一笔预算
+# Tencent Cloud Promotion Center
 
 ####
 
-##### 写在前面：
+##### Before we start
 
 ####
 
-&emsp;&emsp;<span style="font-size:0.9em; color:#1976d2;">每个促销季都有人问“这个价能不能冲”。坑从来不在价格，而在于你买的东西和你要做的事不匹配。这篇按海外用户的视角，讲讲腾讯云国际站这波活动该怎么看。英文版见 <a href="/en/sop/intl/tencent-promo.html">English version</a>。</span>
+&emsp;&emsp;<span style="font-size:0.9em; color:#1976d2;">Every campaign season people ask me whether a given price is worth it. The real trap is almost never the price — it is buying something that does not match the job you actually have. Here is how I would read the Tencent Cloud International promotions if I were starting from zero.</span>
 
-<a href="https://curl.qcloud.com/TWDo85Sa" rel="nofollow sponsored noopener" target="_blank"><img src="/15/cps-cover.png" alt="腾讯云国际站促销中心" /></a>
+<a href="https://curl.qcloud.com/TWDo85Sa" rel="nofollow sponsored noopener" target="_blank"><img src="/15/cps-cover.png" alt="Tencent Cloud promotion center" /></a>
 
 <div align="center">
 
-## 壹 · 这波活动给了什么
+## 1. What the Promotion Center Offers
 
 </div>
 
-| 活动 | 内容 | 适合谁 |
+&emsp;&emsp;The current campaigns boil down to a few blocks:
+
+| Offer | What it is | Best for |
 |---|---|---|
-| 轻量服务器 $1.68/月 | 2核2G 首单，限 1 台 | 博客、小站、机器人、店铺管理 |
-| 轻量服务器 $10.08/年 | 2核2G 年付新用户 | 想锁定年度成本 |
-| 第九代 AMD 实例 | 生产级计算 | 跑真实流量的小团队 |
-| 长期活动 | 新老用户都可参与，最低 8 折 | 不会搬家的业务 |
-| 开发者代金券 | 最高 $610 | 首次购买 |
-| WorkBuddy + TokenHub + COS | AI 办公 + 模型额度 + 向量存储 | 做 AI 应用的团队 |
+| Lighthouse $1.68/month | 2c2g starter bundle, first order, limit 1 | Blogs, small sites, bots, store management |
+| Lighthouse $10.08/year | 2c2g yearly bundle for new users | Anyone who wants a fixed yearly price |
+| 9th-gen AMD servers | CVM instances for production workloads | Small teams running real traffic |
+| Long-term offers | Discounts for both new and existing users, from 20% off | Workloads that will not move |
+| Developer coupons up to $610 | Coupons for new accounts | First-time buyers |
+| WorkBuddy + TokenHub + COS | AI office, model tokens and vector storage bundled | Teams building with AI |
 
 <div align="center">
 
-## 贰 · 我会从哪开始
+## 2. Where I Would Start
 
 </div>
 
-&emsp;&emsp;我自己是这么走过来的：先一台很小的机器跑博客，再慢慢加域名、证书、CDN、对象存储。如果今天让我从零买：
+&emsp;&emsp;My own path was: a tiny server for the blog first, then a domain, a certificate, CDN and object storage as the site grew. If I were buying from scratch today:
 
-1. **先上轻量 2核2G**：$1.68/月够跑静态站、WordPress 或低流量 API
-2. **流量上来再升级**：换更大的轻量或 CVM
-3. **别为“以后可能要用”付三年**：除非你确定业务不会动
-4. **CDN 和 COS 按量买**：图片和静态资源放 COS + CDN，比把带宽全压在服务器上便宜
-5. **先领代金券**：$610 能明显改变第一笔预算的算法
+1. **Start with Lighthouse 2c2g** — $1.68/month is enough for a static site, a WordPress install or a low-traffic API
+2. **Move up only when traffic demands it** — a bigger Lighthouse bundle or a CVM instance
+3. **Do not pay for three years "just in case"** — unless you know the workload will not move
+4. **Buy CDN and COS by usage** — putting images and assets on COS + CDN is far cheaper than carrying all that bandwidth on the server
+5. **Grab the coupons first** — $610 off a first order changes the math considerably
 
-&emsp;&emsp;<span style="color:#43a047;">大家容易忽略的成本是时间。</span>托管云把证书、安全组、监控、工单都包了，省下来的时间才是真正值钱的部分。
+&emsp;&emsp;<span style="color:#43a047;">The cost that people forget is time.</span> A managed cloud takes care of certificates, security groups, monitoring and tickets, which leaves more hours for the thing you actually wanted to build.
 
 <div align="center">
 
-## 叁 · 地域要按用户选
+## 3. Managed Databases
 
 </div>
 
-&emsp;&emsp;最便宜的地域往往不是最合适的。如果你的用户在东南亚，新加坡或雅加达的延迟一定比硅谷好，哪怕价格一样。把服务器放在用户附近，静态资源交给 CDN。
+&emsp;&emsp;Databases are the component that is invisible until it is not. I once migrated a database and forgot one index — every API went slow after the switch. Another time a table was deleted by accident and had to be restored from a backup from days earlier. So I only look at three things:
 
-&emsp;&emsp;如果你的团队每天都在用 AI 工具，那 WorkBuddy + TokenHub + COS 向量桶是这里唯一不是“服务器打折”的活动——它是一整套 AI 开发栈。
+- **Migration** — can the old database move over without downtime
+- **Audit** — who ran what, and when, when something goes wrong
+- **Subscription** — can changes stream out in real time for analysis or backup
+
+&emsp;&emsp;TencentDB covers all three, and the "database" block in the promotion center starts at 5.5x off. Buy a small instance, run the migration and audit flow once, then decide on the production size.
+
+<div align="center">
+
+## 4. Pick a Region for the User, Not for the Price
+
+</div>
+
+&emsp;&emsp;The cheapest region is rarely the best one. If your users are in Southeast Asia, Singapore or Jakarta will beat Silicon Valley on latency every time, even at the same price. Put the server near the people who use the product, and use CDN for the static assets.
+
+&emsp;&emsp;If your teams live in AI tools all day, the WorkBuddy + TokenHub + COS vector bucket bundle is the one offer that is not just a server discount — it is a complete AI development stack in one bill.
 
 ####
 
 <div align="center">
 
-<a href="https://curl.qcloud.com/TWDo85Sa" rel="nofollow sponsored noopener" target="_blank" style="display:inline-block;padding:10px 36px;background:#ff6d00;color:#fff;border-radius:6px;font-size:1.05em;font-weight:bold;text-decoration:none;">打开促销中心</a>
+<a href="https://curl.qcloud.com/TWDo85Sa" rel="nofollow sponsored noopener" target="_blank" style="display:inline-block;padding:10px 36px;background:#ff6d00;color:#fff;border-radius:6px;font-size:1.05em;font-weight:bold;text-decoration:none;">Open the Promotion Center</a>
 
 </div>
 
 ####
 
-&emsp;&emsp;<span style="font-size:0.85em;">全部国际站入口见[《腾讯云国际站推广专场》](/sop/ads/tencent-cloud.html)，英文版见 <a href="/en/sop/intl/tencent-promo.html">English version</a>。</span>
+&emsp;&emsp;<span style="font-size:0.85em;">For the full list of links, see [Tencent Cloud Deals Hub](/sop/ads/tencent-cloud.html).</span>
 
 <div align="center">
 
-#### <span style="color: #d32f2f;">下单之前</span>
+#### <span style="color: #d32f2f;">One last note</span>
 
 </div>
 
-&emsp;&emsp;活动价格和库存会变，下单前再去活动页确认。新用户价通常限购一次，一个账号领不完所有优惠。
+&emsp;&emsp;Promotion prices and stock change. Check the campaign page once more before checkout, and remember that new-user prices are usually limited to a single purchase — you will not be able to stack every discount on one account.
 
-> [!TIP] 相关资料
-> [1] [腾讯云国际站促销中心](https://www.tencentcloud.com/act/pro/promo)  
-> [2] [腾讯云国际站热门产品](https://www.tencentcloud.com/act/pro/cps)  
-> [3] [腾讯云价格计算器](https://buy.tencentcloud.com/price)
+> [!TIP] Related links
+> [1] [Tencent Cloud — Promotion Center](https://www.tencentcloud.com/act/pro/promo)\
+> [2] [Tencent Cloud — Hot Products Zone](https://www.tencentcloud.com/act/pro/cps)\
+> [3] [Tencent Cloud pricing calculator](https://buy.tencentcloud.com/price)
