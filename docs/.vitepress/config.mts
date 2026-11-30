@@ -41,6 +41,7 @@ export default defineConfig({
       themeConfig: {
         // 根级 themeConfig 的中文项会被 locale 覆盖（浅合并）
         outline: { level: [2, 3], label: 'On this page' },
+        langMenuLabel: 'Language / 语言',
         returnToTopLabel: 'Back to top',
         sidebarMenuLabel: 'Related posts',
         lastUpdatedText: 'Last updated',
@@ -48,6 +49,7 @@ export default defineConfig({
         socialLinks: [{ icon: 'github', link: 'https://github.com/handsomezhuzhu' }],
         nav: [
           { text: 'Home', link: '/en/' },
+          { text: 'Personal Homepage', link: 'https://www.zhuzihan.com/' },
           { text: 'Tencent Cloud Deals', link: '/en/sop/intl/tencent-cloud.html' },
           { text: 'Cross-Border', link: '/en/sop/intl/tencent-lighthouse.html' },
           { text: 'AI Office', link: '/en/sop/intl/tencent-workbuddy.html' },
@@ -92,15 +94,14 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
 //      { text: '导航页', link: 'http://home.zhuzihan.com/' },
-      { text: '个人导航', link: 'https://home.zhuzihan.com/' },
+      { text: '个人主页', link: 'https://www.zhuzihan.com/' },
       { text: '主题仓库', link: 'https://github.com/ATQQ/sugar-blog/tree/master/packages/theme' },
       { text: '关于作者', link: 'https://github.com/handsomezhuzhu' },
       { text: '探针', link: 'https://status.zhuzihan.com/' },
       { text: 'AI API测活', link: 'https://api-test.zhuzihan.com/' },
       { text: '文件快递柜', link: 'https://file.zhuzihan.com/' },
 //      { text: 'OpenWebUI', link: 'https://ai.zhuzihan.com/' },
-      { text: '临时2fa', link: 'https://2fa.zhuzihan.com/' },
-      { text: 'English', link: '/en/' }
+      { text: '临时2fa', link: 'https://2fa.zhuzihan.com/' }
       
     ],
     socialLinks: [
