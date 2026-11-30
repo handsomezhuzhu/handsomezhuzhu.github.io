@@ -1,8 +1,11 @@
 <script setup lang="ts">
-import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
+import { ref, computed, inject, onMounted, onUnmounted, watch } from 'vue'
 import { useData } from 'vitepress'
 
 const { isDark, frontmatter } = useData()
+const toggleAppearance = inject<() => void | Promise<void>>('toggle-appearance', () => {
+  isDark.value = !isDark.value
+})
 
 // 图片配置
 const darkImages = [
@@ -69,7 +72,7 @@ const stepBackground = (direction: number) => {
 
 const toggleDebugTheme = () => {
   pauseRotation()
-  isDark.value = !isDark.value
+  void toggleAppearance()
 }
 
 const toggleRotation = () => {
@@ -115,7 +118,7 @@ const show = computed(() => frontmatter.value.layout === 'home')
 
 <template>
   <ClientOnly>
-    <!-- 主题动画负责明暗切换，重建容器清除上一模式尚未结束的图片动画。 -->
+    <!-- 明暗切换时重建容器，清除上一模式尚未结束的图片动画。 -->
     <div :key="isDark ? 'dark' : 'light'" v-show="show" class="bg-slider-container">
       <transition name="bg-fade">
         <div

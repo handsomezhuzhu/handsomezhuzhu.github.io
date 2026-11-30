@@ -27,6 +27,9 @@ const blogTheme = getThemeConfig({
   // 默认开启 markdown 图表支持（会增加一定的构建耗时）
   mermaid: true,
 
+  // 使用自定义淡入淡出，关闭主题自带的圆形转场。
+  darkTransition: false,
+
   // 页脚
   footer: {
     // message 字段支持配置为HTML内容，配置多条可以配置为数组

@@ -178,3 +178,31 @@ html:not(.dark) .VPHome {
     }
   }
 }
+
+/* 整页淡入淡出：旧画面保持不透明，新画面始终在上层渐入。 */
+html::view-transition-old(root),
+html.dark::view-transition-old(root) {
+  animation: none !important;
+  mix-blend-mode: normal;
+  opacity: 1;
+  z-index: 1 !important;
+}
+
+html::view-transition-new(root),
+html.dark::view-transition-new(root) {
+  animation: appearance-fade-in 0.4s ease-in-out both !important;
+  mix-blend-mode: normal;
+  z-index: 2 !important;
+}
+
+@keyframes appearance-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 截图时直接得到目标配色，避免卡片自身的颜色过渡被截在半途中。 */
+html[data-appearance-changing] *,
+html[data-appearance-changing] *::before,
+html[data-appearance-changing] *::after {
+  transition: none !important;
+}
