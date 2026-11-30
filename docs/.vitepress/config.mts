@@ -112,7 +112,8 @@ export default defineConfig({
       { text: 'AI API测活', link: 'https://api-test.zhuzihan.com/' },
       { text: '文件快递柜', link: 'https://file.zhuzihan.com/' },
 //      { text: 'OpenWebUI', link: 'https://ai.zhuzihan.com/' },
-      { text: '临时2fa', link: 'https://2fa.zhuzihan.com/' }
+      { text: '临时2fa', link: 'https://2fa.zhuzihan.com/' },
+      { text: 'English', link: '/en/' }
       
     ],
     socialLinks: [
@@ -120,7 +121,16 @@ export default defineConfig({
         icon: 'github',
         link: 'https://github.com/handsomezhuzhu'
       }
-    ]
+    ],
+    // 主题级多语言：英文分支 UI 文案（主题按 localeIndex 读取）
+    blog: {
+      locales: {
+        en: {
+          tag: { title: '🏷 Tags' },
+          ...enBlogUIConfig,
+        },
+      },
+    },
   },
   vite: {
     css: {
