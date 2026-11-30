@@ -1,9 +1,8 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
-import { useData, useRoute } from 'vitepress'
+import { useData } from 'vitepress'
 
 const { isDark, frontmatter } = useData()
-const route = useRoute()
 
 // 图片配置
 const darkImages = [
@@ -19,7 +18,6 @@ const lightImages = [
 
 const currentImages = computed(() => isDark.value ? darkImages : lightImages)
 const currentIndex = ref(0)
-const nextIndex = ref(1)
 
 // 控制显示的图片
 const activeImage = computed(() => currentImages.value[currentIndex.value])
@@ -31,7 +29,7 @@ const activeImage = computed(() => currentImages.value[currentIndex.value])
 // 这里使用 Vue Transition Group 或 Key 切换
 
 // --- 配置区域 ---
-const INTERVAL_TIME = 15000 // 轮换间隔：5000ms = 5秒
+const INTERVAL_TIME = 15000 // 每 15 秒切换一次
 // ----------------
 
 let timer: any = null
@@ -109,6 +107,9 @@ const show = computed(() => frontmatter.value.layout === 'home')
   height: 100%;
   background-size: cover;
   background-position: center;
+  /* 渐入结束移除动画类后，新图仍需在尚未移除的旧图之上。 */
+  z-index: 2;
+  opacity: 1;
   /* 保持与原主题一致的暗度调整，如果需要的话。
      原主题是在 .VPHome 上盖了一层渐变，所以这里只需要纯图片。
   */
@@ -117,7 +118,6 @@ const show = computed(() => frontmatter.value.layout === 'home')
 /* Vue Transition 动画 */
 .bg-fade-enter-active {
   transition: opacity 1.5s ease;
-  z-index: 2; /* 新图片在最上面 */
 }
 
 .bg-fade-leave-active {
