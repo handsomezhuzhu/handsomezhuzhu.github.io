@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 // 导入主题的配置
-import { blogTheme } from './blog-theme'
+import { blogTheme, enBlogUIConfig } from './blog-theme'
 import { createOpenGraphTags, SITE_ORIGIN } from './og'
 
 // 站点 origin，同时用于生成 canonical / sitemap 与 OG 标签的绝对地址
@@ -26,6 +26,37 @@ export default defineConfig({
   lang: 'zh-cn',
   title: 'SIMON BLOG',
   description: '同是天涯沦落人，相逢何必曾相识',
+  // 中英文切换：root 为中文主站，en 为英文分支（docs/en/）。
+  // site.locales 必须写在最终 config 里，放在 extends 的主题中不会进入 $siteData。
+  locales: {
+    root: {
+      label: '简体中文',
+      lang: 'zh-cn',
+    },
+    en: {
+      label: 'English',
+      lang: 'en',
+      title: 'SIMON BLOG',
+      description: 'Tencent Cloud International and cross-border cloud notes',
+      themeConfig: {
+        // 根级 themeConfig 的中文项会被 locale 覆盖（浅合并）
+        outline: { level: [2, 3], label: 'On this page' },
+        returnToTopLabel: 'Back to top',
+        sidebarMenuLabel: 'Related posts',
+        lastUpdatedText: 'Last updated',
+        logo: '/logo.jpg',
+        socialLinks: [{ icon: 'github', link: 'https://github.com/handsomezhuzhu' }],
+        nav: [
+          { text: 'Home', link: '/en/' },
+          { text: 'Tencent Cloud Deals', link: '/en/sop/intl/tencent-cloud.html' },
+          { text: 'Cross-Border', link: '/en/sop/intl/tencent-lighthouse.html' },
+          { text: 'AI Office', link: '/en/sop/intl/tencent-workbuddy.html' },
+          { text: 'Promotions', link: '/en/sop/intl/tencent-promo.html' },
+          { text: 'About', link: 'https://github.com/handsomezhuzhu' },
+        ],
+      },
+    },
+  },
   lastUpdated: true,
   markdown: {
     math: true
@@ -68,7 +99,8 @@ export default defineConfig({
       { text: 'AI API测活', link: 'https://api-test.zhuzihan.com/' },
       { text: '文件快递柜', link: 'https://file.zhuzihan.com/' },
 //      { text: 'OpenWebUI', link: 'https://ai.zhuzihan.com/' },
-      { text: '临时2fa', link: 'https://2fa.zhuzihan.com/' }
+      { text: '临时2fa', link: 'https://2fa.zhuzihan.com/' },
+      { text: 'English', link: '/en/' }
       
     ],
     socialLinks: [
@@ -76,7 +108,16 @@ export default defineConfig({
         icon: 'github',
         link: 'https://github.com/handsomezhuzhu'
       }
-    ]
+    ],
+    // 主题级多语言：英文分支 UI 文案（主题按 localeIndex 读取）
+    blog: {
+      locales: {
+        en: {
+          tag: { title: '🏷 Tags' },
+          ...enBlogUIConfig,
+        },
+      },
+    },
   },
   vite: {
     css: {

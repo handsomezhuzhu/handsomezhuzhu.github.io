@@ -139,4 +139,51 @@ const blogTheme = getThemeConfig({
   }
 })
 
-export { blogTheme }
+// ─────────────────────────────────────────────────────────────
+// 英文分支（locales.en）的主题 UI 文案
+// 只改界面控件文字，文章内容不受影响。
+// 挂到 config.mts 的 themeConfig.blog.locales.en（主题按 localeIndex 合并）。
+// ─────────────────────────────────────────────────────────────
+const enBlogUIConfig = {
+  hotArticle: {
+    title: '🔥 Popular',
+  },
+  recommend: {
+    title: 'Related Posts',
+    empty: 'No related posts yet',
+    nextText: 'More',
+  },
+  friend: {
+    title: '🤝 Friends',
+  },
+  article: {
+    analyzeTitles: {
+      topWordCount: '{{value}} words',
+      topReadTime: '{{value}} min read',
+      inlineWordCount: '{{value}} words',
+      inlineReadTime: '{{value}} min',
+      wordCount: 'Word count',
+      readTime: 'Est. reading time',
+      author: 'Author',
+      publishDate: 'Published',
+      lastUpdated: 'Last updated',
+      tag: 'Tags',
+    },
+  },
+  comment: {
+    label: 'Comments',
+    type: 'giscus',
+    options: {
+      repo: 'handsomezhuzhu/handsomezhuzhu.github.io',
+      repoId: 'R_kgDOPjK9uQ',
+      category: 'Q&A',
+      categoryId: 'DIC_kwDOPjK9uc4CukWC',
+      mapping: 'pathname',
+      inputPosition: 'top',
+      lang: 'en',
+    },
+    mobileMinify: false,
+  },
+}
+
+export { blogTheme, enBlogUIConfig }
