@@ -2,7 +2,7 @@
 lang: en
 title: WorkBuddy and TokenHub - When AI Office Is Worth Paying For
 top: 0
-date: 2026-05-12 20:30:00
+date: 2026-11-30 20:30:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">An honest look at when an AI office workbench actually saves time, and how the WorkBuddy + TokenHub + COS bundle fits a small international team.</span>
 '
