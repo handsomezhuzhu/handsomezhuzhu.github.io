@@ -15,7 +15,7 @@ sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/cps-cover.png
-sticky: 100
+sticky: 75
 hidden: false
 recommend: true
 publish: true

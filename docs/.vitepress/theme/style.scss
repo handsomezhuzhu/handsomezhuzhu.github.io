@@ -206,3 +206,13 @@ html[data-appearance-changing] *::before,
 html[data-appearance-changing] *::after {
   transition: none !important;
 }
+
+/* 仅关闭主题切换按钮的触摸高亮和蓝色悬停边框。 */
+.VPSwitchAppearance,
+.VPSwitchAppearance * {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.VPSwitchAppearance:hover {
+  border-color: var(--vp-input-border-color);
+}
