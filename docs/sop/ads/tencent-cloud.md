@@ -28,7 +28,7 @@ publish: true
 
 ####
 
-&emsp;&emsp;<span style="font-size:0.9em; color:#1976d2;">这一页是给海外用户的版本。如果你人在境外、公司注册在海外，或者业务主要面向海外市场，用腾讯云国内站会卡在实名认证、支付方式和节点选择上，所以这里只收**腾讯云国际站（Tencent Cloud International）**的入口。英文读者可以看 <a href="/en/sop/intl/tencent-cloud.html">English version</a>。</span>
+&emsp;&emsp;<span style="font-size:0.9em; color:#1976d2;">这一页是给海外用户的版本。如果你人在境外、公司注册在海外，或者业务主要面向海外市场，用腾讯云国内站会卡在实名认证、支付方式和节点选择上，所以这里只收<strong>腾讯云国际站（Tencent Cloud International）</strong>的入口。英文读者可以看 <a href="/en/sop/intl/tencent-cloud.html">English version</a>。</span>
 
 &emsp;&emsp;所有链接都是我的推广链接，下单价格与官网一致，我会获得少量返佣。
 
