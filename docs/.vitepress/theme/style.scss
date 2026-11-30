@@ -162,3 +162,19 @@ code, pre, kbd, button, input, textarea, .el-button, .VPButton {
   font-size: 17px !important;
   font-weight: 700 !important;
 }
+
+/* 浅色首页：文章卡片与右侧栏文字统一为纯黑，保证图片背景上的可读性。 */
+html:not(.dark) .VPHome {
+  .blog-item,
+  .blog-info {
+    --description-font-color: #000;
+    --badge-font-color: #000;
+    --vp-c-text-1: #000;
+    --vp-c-text-2: #000;
+
+    &,
+    * {
+      color: #000 !important;
+    }
+  }
+}
