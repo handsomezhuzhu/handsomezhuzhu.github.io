@@ -6,14 +6,14 @@ const { isDark, frontmatter } = useData()
 
 // 图片配置
 const darkImages = [
-//  '/bg.webp',
-  '/bg2.webp',
-  '/bg3.jpeg'
+  '/backgrounds/dark-city.webp',
+  '/backgrounds/dark-forest.webp'
 ]
 
 const lightImages = [
-  '/bgw.webp',
-  '/bgw2.jpeg'
+  '/backgrounds/light-clouds.webp',
+  '/backgrounds/light-cloud-sea.webp',
+  '/backgrounds/light-snow-lake.webp'
 ]
 
 const currentImages = computed(() => isDark.value ? darkImages : lightImages)
