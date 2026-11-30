@@ -25,6 +25,8 @@ const lightImages = [
 
 const currentImages = computed(() => isDark.value ? darkImages : lightImages)
 const currentIndex = ref(0)
+const isDev = import.meta.env.DEV
+const rotationPaused = ref(false)
 
 // 控制显示的图片
 const activeImage = computed(() => currentImages.value[currentIndex.value])
@@ -39,17 +41,44 @@ const activeImage = computed(() => currentImages.value[currentIndex.value])
 const INTERVAL_TIME = 15000 // 每 15 秒切换一次
 // ----------------
 
-let timer: any = null
+let timer: ReturnType<typeof setInterval> | null = null
 
 const startRotation = () => {
   stopRotation()
+  if (rotationPaused.value) return
   timer = setInterval(() => {
     currentIndex.value = (currentIndex.value + 1) % currentImages.value.length
   }, INTERVAL_TIME)
 }
 
 const stopRotation = () => {
-  if (timer) clearInterval(timer)
+  if (timer !== null) clearInterval(timer)
+  timer = null
+}
+
+// 手动检查时暂停轮播，避免刚选中的图片又被自动换走。
+const pauseRotation = () => {
+  rotationPaused.value = true
+  stopRotation()
+}
+
+const stepBackground = (direction: number) => {
+  pauseRotation()
+  currentIndex.value = (currentIndex.value + direction + currentImages.value.length) % currentImages.value.length
+}
+
+const toggleDebugTheme = () => {
+  pauseRotation()
+  isDark.value = !isDark.value
+}
+
+const toggleRotation = () => {
+  if (rotationPaused.value) {
+    rotationPaused.value = false
+    startRotation()
+  } else {
+    pauseRotation()
+  }
 }
 
 // 监听模式变化，重置索引，防止索引越界
@@ -96,10 +125,75 @@ const show = computed(() => frontmatter.value.layout === 'home')
         ></div>
       </transition>
     </div>
+    <aside v-if="isDev && show" class="bg-debug-panel" aria-label="背景调试工具">
+      <div class="bg-debug-heading">
+        <strong>背景调试 · DEV</strong>
+        <span>{{ isDark ? '暗色' : '浅色' }} {{ currentIndex + 1 }}/{{ currentImages.length }} · {{ rotationPaused ? '已暂停' : '自动轮播' }}</span>
+      </div>
+      <div class="bg-debug-filename" :title="activeImage">{{ activeImage.split('/').pop() }}</div>
+      <div class="bg-debug-actions">
+        <button type="button" @click="stepBackground(-1)">上一张</button>
+        <button type="button" @click="stepBackground(1)">下一张</button>
+        <button type="button" @click="toggleDebugTheme">切到{{ isDark ? '浅色' : '暗色' }}</button>
+        <button type="button" @click="toggleRotation">{{ rotationPaused ? '继续轮播' : '暂停轮播' }}</button>
+      </div>
+    </aside>
   </ClientOnly>
 </template>
 
 <style scoped>
+.bg-debug-panel {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  z-index: 100;
+  width: min(420px, calc(100vw - 32px));
+  padding: 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg);
+  box-shadow: 0 4px 20px rgb(0 0 0 / 18%);
+  color: var(--vp-c-text-1);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.bg-debug-heading,
+.bg-debug-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bg-debug-heading {
+  justify-content: space-between;
+}
+
+.bg-debug-filename {
+  margin: 6px 0 10px;
+  overflow-wrap: anywhere;
+  font-family: var(--vp-font-family-mono);
+}
+
+.bg-debug-actions button {
+  padding: 5px 10px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  background: var(--vp-c-bg-soft);
+  color: inherit;
+  cursor: pointer;
+}
+
+.bg-debug-actions button:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+.bg-debug-actions button:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
 .bg-slider-container {
   position: fixed;
   top: 0;
