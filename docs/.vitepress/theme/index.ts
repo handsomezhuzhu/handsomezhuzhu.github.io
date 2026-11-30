@@ -1,6 +1,7 @@
 import BlogTheme from '@sugarat/theme'
-import { h } from 'vue'
+import { defineComponent, h } from 'vue'
 import BackgroundSlider from './components/BackgroundSlider.vue'
+import { useAppearanceTransition } from './useAppearanceTransition'
 
 // 自定义样式重载
 import './style.scss'
@@ -10,11 +11,14 @@ import './style.scss'
 
 export default {
   ...BlogTheme,
-  Layout: () => {
-    return h(BlogTheme.Layout, null, {
-      'layout-bottom': () => h(BackgroundSlider)
-    })
-  },
+  Layout: defineComponent({
+    setup() {
+      useAppearanceTransition()
+      return () => h(BlogTheme.Layout, null, {
+        'layout-bottom': () => h(BackgroundSlider)
+      })
+    }
+  }),
   enhanceApp({ app, router, siteData }) {
     // 调用原主题的 enhanceApp
     if (BlogTheme.enhanceApp) {
