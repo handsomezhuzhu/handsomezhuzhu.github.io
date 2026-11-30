@@ -2,6 +2,7 @@ import BlogTheme from '@sugarat/theme'
 import { defineComponent, h } from 'vue'
 import BackgroundSlider from './components/BackgroundSlider.vue'
 import { useAppearanceTransition } from './useAppearanceTransition'
+import { useResponsivePagination } from './useResponsivePagination'
 
 // 自定义样式重载
 import './style.scss'
@@ -14,6 +15,7 @@ export default {
   Layout: defineComponent({
     setup() {
       useAppearanceTransition()
+      useResponsivePagination()
       return () => h(BlogTheme.Layout, null, {
         'layout-bottom': () => h(BackgroundSlider)
       })

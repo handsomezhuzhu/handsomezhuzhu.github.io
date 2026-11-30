@@ -21,5 +21,8 @@ blog:
  # 设置 inspiringTimeout 可以实现自动切换
  inspiringTimeout: 5000
  pageSize: 20
+ pageSizeByDevice:
+   mobile: 6
+   tablet: 10
  
 ---
