@@ -9,19 +9,19 @@ const toggleAppearance = inject<() => void | Promise<void>>('toggle-appearance',
 
 // 图片配置
 const darkImages = [
+  '/backgrounds/dark-forest.webp',
   '/backgrounds/dark-golden-snow.webp',
   '/backgrounds/dark-golden-valley.webp',
   '/backgrounds/dark-evening-tree.webp',
   '/backgrounds/dark-mono-coast.webp',
   '/backgrounds/dark-sailboat.webp',
   '/backgrounds/dark-sea-cave.webp',
-  '/backgrounds/dark-misty-coast.webp',
-  '/backgrounds/dark-forest.webp'
+  '/backgrounds/dark-misty-coast.webp'
 ]
 
 const lightImages = [
-  '/backgrounds/light-blue-mountains.webp',
   '/backgrounds/light-forest-sunset.webp',
+  '/backgrounds/light-blue-mountains.webp',
   '/backgrounds/light-cloud-sea.webp',
   '/backgrounds/light-snow-lake.webp'
 ]
