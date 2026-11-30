@@ -20,6 +20,6 @@ blog:
 
  # 设置 inspiringTimeout 可以实现自动切换
  inspiringTimeout: 5000
- pageSize: 11
+ pageSize: 20
  
 ---
