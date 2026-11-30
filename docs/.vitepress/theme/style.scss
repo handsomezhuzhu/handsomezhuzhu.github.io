@@ -216,3 +216,31 @@ html[data-appearance-changing] *::after {
 .VPSwitchAppearance:hover {
   border-color: var(--vp-input-border-color);
 }
+
+/* 阅读页整屏透出淡背景，导航和侧栏用轻遮罩与模糊隔开滚动文字。 */
+.Layout:has(.bg-slider-container.is-article) {
+  --vp-nav-bg-color: transparent;
+  --vp-sidebar-bg-color: transparent;
+  --vp-local-nav-bg-color: transparent;
+  --vp-nav-screen-bg-color: transparent;
+
+  .VPNav,
+  .VPNavBar .content-body,
+  .VPSidebar .curtain,
+  .VPFooter {
+    background-color: transparent;
+  }
+
+  .VPNavBar,
+  .VPLocalNav,
+  .VPSidebar,
+  .VPNavScreen {
+    background-color: rgba(var(--bg-gradient-home), 0.35) !important;
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+  }
+
+  .VPDoc .aside-curtain {
+    background: none;
+  }
+}
