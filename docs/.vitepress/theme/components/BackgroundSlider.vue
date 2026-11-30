@@ -2,7 +2,7 @@
 import { ref, computed, inject, onMounted, onUnmounted, watch } from 'vue'
 import { useData } from 'vitepress'
 
-const { isDark, frontmatter } = useData()
+const { isDark, frontmatter, page } = useData()
 const toggleAppearance = inject<() => void | Promise<void>>('toggle-appearance', () => {
   isDark.value = !isDark.value
 })
@@ -112,14 +112,21 @@ onUnmounted(() => {
   stopRotation()
 })
 
-// 只在首页显示
-const show = computed(() => frontmatter.value.layout === 'home')
+// 首页正常展示，文章页以低透明度复用同一套轮播；404 和自定义布局不显示。
+const isArticle = computed(() => !page.value.isNotFound && (frontmatter.value.layout ?? 'doc') === 'doc')
+const show = computed(() => frontmatter.value.layout === 'home' || isArticle.value)
 </script>
 
 <template>
   <ClientOnly>
     <!-- 明暗切换时重建容器，清除上一模式尚未结束的图片动画。 -->
-    <div :key="isDark ? 'dark' : 'light'" v-show="show" class="bg-slider-container">
+    <div
+      :key="isDark ? 'dark' : 'light'"
+      v-show="show"
+      class="bg-slider-container"
+      :class="{ 'is-article': isArticle }"
+      aria-hidden="true"
+    >
       <transition name="bg-fade">
         <div
           :key="activeImage"
@@ -206,6 +213,15 @@ const show = computed(() => frontmatter.value.layout === 'home')
   z-index: -10; /* 放在最底层 */
   pointer-events: none;
   overflow: hidden;
+}
+
+/* 在整个图片容器上降低强度，轮播交叠时也不会变深或闪烁。 */
+.bg-slider-container.is-article {
+  opacity: 0.08;
+}
+
+.dark .bg-slider-container.is-article {
+  opacity: 0.12;
 }
 
 .bg-slide-item {
