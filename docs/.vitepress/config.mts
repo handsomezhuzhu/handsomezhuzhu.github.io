@@ -121,6 +121,26 @@ export default defineConfig({
     },
   },
   vite: {
+    plugins: [
+      {
+        // main 分支：切换英文只换界面控件，文章列表保持中文站全部文章。
+        // 主题插件按路径前缀生成 locales.en.pagesData（只含 /en/ 下文章），
+        // 这里在其后把 en 替换为 root（中文）那份完整文章列表。
+        name: 'blog-en-share-root-articles',
+        enforce: 'post',
+        configResolved(config: any) {
+          const blog = config.vitepress?.site?.themeConfig?.blog
+          const locales = blog?.locales
+          if (!locales?.en) {
+            return
+          }
+          const rootArticles = locales.root?.pagesData
+          if (Array.isArray(rootArticles) && rootArticles.length > 0) {
+            locales.en.pagesData = rootArticles
+          }
+        },
+      },
+    ],
     css: {
       preprocessorOptions: {
         scss: {
