@@ -30,7 +30,10 @@ const blogTheme = getThemeConfig({
   // 页脚
   footer: {
     // message 字段支持配置为HTML内容，配置多条可以配置为数组
-    message: '<span>联系邮箱：<a href="mailto:zhuzihan@zhuzihan.com">zhuzihan@zhuzihan.com</a></span>',
+    message: [
+      '<span>联系邮箱：<a href="mailto:zhuzihan@zhuzihan.com">zhuzihan@zhuzihan.com</a></span>',
+      '<span>其他站点：<a href="https://www.zzh6.com" target="_blank" rel="noopener">www.zzh6.com</a> ｜ <a href="https://www.9q.hk" target="_blank" rel="noopener">www.9q.hk</a></span>',
+    ],
     copyright: 'MIT License | SIMON',
     version: false,
   },
@@ -137,6 +140,14 @@ const blogTheme = getThemeConfig({
 // 挂到 config.mts 的 themeConfig.blog.locales.en（主题按 localeIndex 合并）。
 // ─────────────────────────────────────────────────────────────
 const enBlogUIConfig = {
+  footer: {
+    message: [
+      '<span>Contact: <a href="mailto:zhuzihan@zhuzihan.com">zhuzihan@zhuzihan.com</a></span>',
+      '<span>Other sites: <a href="https://www.zzh6.com" target="_blank" rel="noopener">www.zzh6.com</a> | <a href="https://www.9q.hk" target="_blank" rel="noopener">www.9q.hk</a></span>',
+    ],
+    copyright: 'MIT License | SIMON',
+    version: false,
+  },
   hotArticle: {
     title: '🔥 Popular',
   },
