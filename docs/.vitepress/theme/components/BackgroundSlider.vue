@@ -49,6 +49,10 @@ const stopRotation = () => {
 watch(isDark, () => {
   // 切换模式时，重置 index，确保展示对应模式的第一张图
   currentIndex.value = 0
+  // 避免自动轮播紧接着触发，打断主题切换动画。
+  if (timer !== null) {
+    startRotation()
+  }
 })
 
 
@@ -75,7 +79,8 @@ const show = computed(() => frontmatter.value.layout === 'home')
 
 <template>
   <ClientOnly>
-    <div v-show="show" class="bg-slider-container">
+    <!-- 主题动画负责明暗切换，重建容器清除上一模式尚未结束的图片动画。 -->
+    <div :key="isDark ? 'dark' : 'light'" v-show="show" class="bg-slider-container">
       <transition name="bg-fade">
         <div
           :key="activeImage"
