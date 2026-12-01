@@ -10,6 +10,7 @@ const toggleAppearance = inject<() => void | Promise<void>>('toggle-appearance',
 // 图片配置
 const darkImages = [
   '/backgrounds/dark-forest.webp',
+  '/backgrounds/dark-misty-mountains.webp',
   '/backgrounds/dark-golden-snow.webp',
   '/backgrounds/dark-golden-valley.webp',
   '/backgrounds/dark-evening-tree.webp',
