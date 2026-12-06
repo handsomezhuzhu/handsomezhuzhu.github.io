@@ -1,7 +1,7 @@
 import { nextTick, provide } from 'vue'
 import { useData } from 'vitepress'
 
-export function useAppearanceTransition() {
+export function useAppearanceTransition(wallpaperReady: () => Promise<void>) {
   const { isDark } = useData()
   let changing = false
 
@@ -15,21 +15,12 @@ export function useAppearanceTransition() {
 
     changing = true
     const root = document.documentElement
-    // 保持目标背景的解码结果，直到新画面完全接替旧画面。
-    const images: HTMLImageElement[] = []
     try {
       const transition = document.startViewTransition(async () => {
         root.setAttribute('data-appearance-changing', '')
         isDark.value = nextDark
+        await wallpaperReady()
         await nextTick()
-        await Promise.all(Array.from(document.querySelectorAll<HTMLElement>('.bg-slide-item')).map(async (background) => {
-          const source = background.style.backgroundImage.match(/^url\(["']?(.*?)["']?\)$/)?.[1]
-          if (!source) return
-          const image = new Image()
-          images.push(image)
-          image.src = source
-          await image.decode().catch(() => undefined)
-        }))
       })
       await transition.ready.catch(() => undefined)
       await transition.finished

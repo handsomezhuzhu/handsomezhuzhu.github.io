@@ -1,4 +1,3 @@
-/* 引入 HarmonyOS Sans SC 字体（本地 woff2） */
 @font-face {
   font-family: 'HarmonyOS Sans SC';
   font-weight: 400;
@@ -15,171 +14,12 @@
   src: url('/fonts/harmony-sans-sc-medium.woff2') format('woff2');
 }
 
-/* 全局字体覆盖 */
 :root {
   --vp-font-family-base: 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --vp-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'HarmonyOS Sans SC', monospace;
-  --el-font-family: 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --el-font-family: var(--vp-font-family-base);
 }
 
-/* 调整字间距（中文阅读更舒展，代码/按钮保持紧凑） */
-body {
-  letter-spacing: 0.07em;
-}
-
-/* 标题字间距（比正文略大；想更紧调小，更松调大） */
-.vp-doc h1, .vp-doc h2, .vp-doc h3, .vp-doc h4, .vp-doc h5, .vp-doc h6 {
-  letter-spacing: 0.06em;
-}
-
-code, pre, kbd, button, input, textarea, .el-button, .VPButton {
-  letter-spacing: normal;
-}
-
-.VPHome {
-  // 定义遮罩样式
-  background: radial-gradient(ellipse,
-      rgba(var(--bg-gradient-home), 0.53) 0%,
-      rgba(var(--bg-gradient-home), 0) 2000%);
-
-  // 自定义首页背景图
-  &::before {
-    display: none;
-    // background-size: cover;
-    // // 默认是暗色模式的背景
-    // background-image: url(/bg.webp);
-  }
-}
-
-// 亮色模式下切换背景
-// html:not(.dark) .VPHome::before {
-//   background-image: url(/bgw.webp);
-// }
-
-
-
-.blog-item .pin.pin::before {
-  // 修改颜色
-  background-image: linear-gradient(#1E90FF, #1E90FF);
-}
-
-/* 友链描述支持多行 */
-.friend-list li .des {
-  white-space: pre-wrap !important;
-  display: -webkit-box !important;
-  -webkit-line-clamp: 2 !important;
-  -webkit-box-orient: vertical !important;
-  text-overflow: ellipsis !important;
-  line-height: 1.4 !important;
-  height: auto !important;
-  overflow: hidden !important;
-  font-size: 13px !important;
-}
-
-/* 增加间距，让文字靠右一点 */
-.friend-list li .info-wrapper {
-  padding-left: 16px !important;
-}
-
-.friend-list li {
-  padding: 0 4px !important;
-}
-
-/* 首页主标题放大 */
-.VPHome h1 .name {
-  font-size: 4.2rem !important;
-
-  @media (max-width: 768px) {
-    font-size: 2.2rem !important;
-  }
-}
-
-/* 美化文章底部的 TIP 提示块和标题图标 */
-.vp-doc .custom-block.tip {
-  border: 1px solid rgba(25, 118, 210, 0.16);
-  background:
-    linear-gradient(135deg, rgba(25, 118, 210, 0.08), rgba(255, 255, 255, 0.92));
-  border-radius: 16px;
-  box-shadow: 0 10px 24px rgba(25, 118, 210, 0.08);
-}
-
-.dark .vp-doc .custom-block.tip {
-  background:
-    linear-gradient(135deg, rgba(77, 171, 247, 0.12), rgba(17, 24, 39, 0.9));
-  border-color: rgba(77, 171, 247, 0.22);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
-}
-
-.vp-doc .custom-block.tip .custom-block-title {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #1565c0;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-}
-
-.dark .vp-doc .custom-block.tip .custom-block-title {
-  color: #74c0fc;
-}
-
-.vp-doc .custom-block.tip .custom-block-title::before {
-  content: "i";
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #1e88e5, #42a5f5);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 700;
-  box-shadow: 0 6px 14px rgba(30, 136, 229, 0.28);
-}
-
-/* 精选文章序号：去掉圆角背景，直接用颜色区分 */
-.recommend-container li:nth-child(1) .num {
-  background-color: transparent !important;
-  color: #f56c6c !important;
-  border-radius: 0 !important;
-  font-size: 17px !important;
-  font-weight: 700 !important;
-}
-
-.recommend-container li:nth-child(2) .num {
-  background-color: transparent !important;
-  color: #67c23a !important;
-  border-radius: 0 !important;
-  font-size: 17px !important;
-  font-weight: 700 !important;
-}
-
-.recommend-container li:nth-child(3) .num {
-  background-color: transparent !important;
-  color: var(--vp-c-brand-2) !important;
-  border-radius: 0 !important;
-  font-size: 17px !important;
-  font-weight: 700 !important;
-}
-
-/* 浅色首页：文章卡片与右侧栏文字统一为纯黑，保证图片背景上的可读性。 */
-html:not(.dark) .VPHome {
-  .blog-item,
-  .blog-info {
-    --description-font-color: #000;
-    --badge-font-color: #000;
-    --vp-c-text-1: #000;
-    --vp-c-text-2: #000;
-
-    &,
-    * {
-      color: #000 !important;
-    }
-  }
-}
-
-/* 整页淡入淡出：旧画面保持不透明，新画面始终在上层渐入。 */
 html::view-transition-old(root),
 html.dark::view-transition-old(root) {
   animation: none !important;
@@ -200,47 +40,25 @@ html.dark::view-transition-new(root) {
   to { opacity: 1; }
 }
 
-/* 截图时直接得到目标配色，避免卡片自身的颜色过渡被截在半途中。 */
 html[data-appearance-changing] *,
 html[data-appearance-changing] *::before,
 html[data-appearance-changing] *::after {
   transition: none !important;
 }
 
-/* 仅关闭主题切换按钮的触摸高亮和蓝色悬停边框。 */
-.VPSwitchAppearance,
-.VPSwitchAppearance * {
+.VPSwitchAppearance {
   -webkit-tap-highlight-color: transparent;
 }
 
-.VPSwitchAppearance:hover {
-  border-color: var(--vp-input-border-color);
+.friend-list li .des {
+  display: -webkit-box;
+  height: auto !important;
+  overflow: hidden;
+  white-space: pre-wrap !important;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 
-/* 阅读页整屏透出淡背景，导航和侧栏用轻遮罩与模糊隔开滚动文字。 */
-.Layout:has(.bg-slider-container.is-article) {
-  --vp-nav-bg-color: transparent;
-  --vp-sidebar-bg-color: transparent;
-  --vp-local-nav-bg-color: transparent;
-  --vp-nav-screen-bg-color: transparent;
-
-  .VPNav,
-  .VPNavBar .content-body,
-  .VPSidebar .curtain,
-  .VPFooter {
-    background-color: transparent;
-  }
-
-  .VPNavBar,
-  .VPLocalNav,
-  .VPSidebar,
-  .VPNavScreen {
-    background-color: rgba(var(--bg-gradient-home), 0.35) !important;
-    -webkit-backdrop-filter: blur(16px);
-    backdrop-filter: blur(16px);
-  }
-
-  .VPDoc .aside-curtain {
-    background: none;
-  }
+.friend-list li .info-wrapper {
+  padding-left: 12px !important;
 }

@@ -1,0 +1,397 @@
+@use './materials' as *;
+
+@property --glass-wallpaper-color {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #5e7d73;
+}
+
+html:root,
+html:root[theme] {
+  --vp-layout-max-width: 1512px;
+  --vp-nav-height: 76px;
+  --vp-sidebar-width: 252px;
+  --vp-c-bg: #eef4ef;
+  --vp-c-bg-alt: #e3ece6;
+  --vp-c-bg-soft: #e5eee7;
+  --vp-c-text-1: #182a24;
+  --vp-c-text-2: #3d554b;
+  --vp-c-text-3: #526b60;
+  --vp-c-divider: #c6d5cd;
+  --vp-c-gutter: #d8e4dc;
+  --vp-c-brand-1: #216951;
+  --vp-c-brand-2: #30785f;
+  --vp-c-brand-3: #256b54;
+  --vp-c-brand-soft: rgb(38 117 88 / 13%);
+  --vp-c-default-soft: rgb(33 80 64 / 10%);
+  --vp-nav-bg-color: transparent;
+  --vp-sidebar-bg-color: transparent;
+  --vp-local-nav-bg-color: transparent;
+  --vp-nav-screen-bg-color: transparent;
+  --vp-code-block-bg: #e5ede7;
+  --description-font-color: var(--vp-c-text-2);
+  --badge-font-color: var(--vp-c-text-3);
+  --glass-wallpaper-color: #5e7d73;
+  --glass-surface-base: rgb(247 253 248 / 77%);
+  --glass-raised-base: rgb(245 252 248 / 94%);
+  --glass-control-base: rgb(247 255 251 / 66%);
+  --glass-active-base: #d8ede3;
+  --glass-surface: color-mix(in srgb, var(--glass-surface-base) 81%, var(--glass-wallpaper-color));
+  --glass-raised: color-mix(in srgb, var(--glass-raised-base) 90%, var(--glass-wallpaper-color));
+  --glass-control: color-mix(in srgb, var(--glass-control-base) 77%, var(--glass-wallpaper-color));
+  --glass-control-active: color-mix(in srgb, var(--glass-active-base) 68%, var(--glass-wallpaper-color));
+  --glass-edge: rgb(74 118 100 / 25%);
+  --glass-highlight: rgb(255 255 255 / 85%);
+  --glass-sheen: rgb(255 255 255 / 40%);
+  --glass-shadow: 0 15px 48px rgb(34 66 53 / 10%);
+  --glass-reading-wallpaper: .12;
+  --glass-blur: blur(18px) saturate(1.18);
+  --glass-page-width: 1260px;
+  --glass-gutter: clamp(18px, 3vw, 40px);
+}
+
+html:root {
+  transition: --glass-wallpaper-color 1.5s ease-in-out;
+}
+
+html[data-appearance-changing]:root {
+  transition: none;
+}
+
+html.dark:root,
+html.dark:root[theme] {
+  --vp-c-bg: #101b1a;
+  --vp-c-bg-alt: #162421;
+  --vp-c-bg-soft: #1a2926;
+  --vp-c-text-1: #edf7f0;
+  --vp-c-text-2: #becec8;
+  --vp-c-text-3: #a3bbb2;
+  --vp-c-divider: #334944;
+  --vp-c-gutter: #273832;
+  --vp-c-brand-1: #9fe1c5;
+  --vp-c-brand-2: #80c9ad;
+  --vp-c-brand-3: #73ae96;
+  --vp-c-brand-soft: rgb(129 220 185 / 15%);
+  --vp-c-default-soft: rgb(182 229 211 / 12%);
+  --vp-code-block-bg: #101b1a;
+  --glass-surface-base: rgb(16 29 27 / 77%);
+  --glass-raised-base: rgb(20 35 32 / 95%);
+  --glass-control-base: rgb(28 47 43 / 83%);
+  --glass-active-base: #294a41;
+  --glass-edge: rgb(194 234 217 / 21%);
+  --glass-highlight: rgb(222 250 237 / 21%);
+  --glass-sheen: rgb(217 255 241 / 8%);
+  --glass-shadow: 0 18px 56px rgb(0 9 7 / 24%);
+  --glass-reading-wallpaper: .18;
+}
+
+.VPNav .VPNavBar,
+.VPNav .VPNavBar .content-body {
+  height: var(--vp-nav-height) !important;
+  background: transparent !important;
+}
+
+.VPNav,
+.VPNav .VPNavBar .divider,
+.VPNav .VPNavBar .divider-line {
+  background: transparent !important;
+}
+
+.VPNav .VPNavBar.screen-open {
+  border-bottom: 0;
+}
+
+.VPNavBar > .wrapper {
+  padding: 0 var(--glass-gutter) !important;
+}
+
+.VPNavBar > .wrapper > .container {
+  position: relative;
+  max-width: calc(var(--glass-page-width) + 24px) !important;
+  align-items: center;
+}
+
+.VPNavBar .container > .title {
+  position: static !important;
+  width: auto !important;
+  padding: 0 !important;
+}
+
+.VPNavBarTitle .title {
+  gap: 9px;
+  font-size: 15px;
+  letter-spacing: .04em;
+}
+
+.VPNavBarTitle img.VPImage.logo {
+  width: 32px;
+  height: 32px;
+  margin-right: 0;
+  border: 1px solid var(--glass-edge);
+  border-radius: 11px;
+}
+
+.VPNavBar .container > .content {
+  padding: 0 !important;
+  position: static !important;
+  min-width: 0;
+}
+
+.VPNavBar .content-body {
+  position: static !important;
+  gap: 8px;
+}
+
+.VPNavBar :is(.appearance, .social-links)::before,
+.VPNavBar .VPNavBarExtra .button::before {
+  display: none !important;
+}
+
+.VPNavBarMenu {
+  @include material(var(--glass-surface), 100px);
+  @include blur;
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  height: 48px;
+  padding: 4px;
+  gap: 2px;
+  white-space: nowrap;
+  flex-wrap: nowrap !important;
+  align-items: stretch;
+}
+
+.VPNavBar .VPNavBarMenuLink,
+.VPNavBar .VPNavBarMenuGroup > .button {
+  position: relative;
+  z-index: 1;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 99px;
+  line-height: 38px;
+  font-size: 13px !important;
+  color: var(--vp-c-text-1);
+}
+
+.VPNavBar .VPNavBarMenuGroup > .button .text {
+  font-size: inherit !important;
+}
+
+.VPNavBar .VPNavBarMenuLink.active,
+.VPNavBar .VPNavBarMenuGroup.active > .button {
+  background: var(--glass-control-active);
+  color: var(--vp-c-text-1);
+}
+
+.VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink, .VPNavBarMenuGroup > .button):is(:hover, :focus-visible) {
+  color: var(--vp-c-text-1);
+  background: var(--glass-control);
+}
+
+.VPNavBar .VPNavBarMenu[data-liquid-rendered] :is(.VPNavBarMenuLink, .VPNavBarMenuGroup > .button) {
+  background: transparent;
+}
+
+.VPNavBar .VPFlyout .menu {
+  z-index: 3;
+}
+
+.VPMenu {
+  @include material(var(--glass-raised), 18px);
+  @include blur;
+  padding: 7px;
+}
+
+.VPNavBar .blog-search {
+  position: relative;
+  flex: none;
+}
+
+.VPNavBar .blog-search > .nav-search-btn-wait {
+  @include material(var(--glass-control), 100px);
+  @include blur;
+  position: relative;
+  z-index: 1;
+  min-width: 42px;
+  height: 42px;
+  padding: 0 12px;
+  color: var(--vp-c-text-1);
+}
+
+.VPNavBar .blog-search[data-liquid-rendered] > .nav-search-btn-wait {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
+}
+
+.VPNavBar .nav-search-btn-wait .metaKey {
+  border-radius: 6px;
+  border-color: var(--glass-edge);
+}
+
+.VPNavBar .VPNavBarSocialLinks {
+  margin: 0;
+}
+
+.VPNavBar :is(.VPNavBarAppearance, .VPNavBarSocialLinks, .VPNavBarExtra, .VPNavBarHamburger) {
+  @include material(var(--glass-control), 100px);
+  @include blur;
+  padding: 0 3px;
+  min-height: 40px;
+}
+
+.VPNavBar .VPNavBarAppearance {
+  position: relative;
+  padding-inline: 8px;
+}
+
+.VPNavBar .VPNavBarHamburger {
+  width: 42px;
+  height: 42px;
+}
+
+.VPSwitchAppearance {
+  position: relative;
+  z-index: 1;
+  width: 42px;
+  border-color: var(--glass-edge);
+  background: var(--vp-c-default-soft);
+}
+
+.VPSwitchAppearance .check {
+  transition-timing-function: cubic-bezier(.2, .9, .32, 1.35);
+}
+
+.VPNav .VPNavScreen {
+  @include blur;
+  background: var(--glass-raised);
+  overscroll-behavior: contain;
+}
+
+.VPNavScreen .appearance {
+  border-radius: 32px;
+  background: var(--vp-c-default-soft);
+}
+
+.liquid-optics {
+  position: absolute;
+  z-index: 0;
+  inset: -8px;
+  width: calc(100% + 16px);
+  height: calc(100% + 16px);
+  pointer-events: none !important;
+}
+
+.VPNavBarMenu > .VPNavBarMenuGroup {
+  position: relative;
+}
+
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
+
+.VPSkipLink {
+  z-index: calc(var(--vp-z-index-nav) + 2);
+}
+
+.VPLocalSearchBox .shell {
+  @include material(var(--glass-raised), 24px);
+  @include blur;
+}
+
+.VPLocalSearchBox :is(.search-bar, .result) {
+  border-radius: 14px;
+}
+
+html body [command-dialog-wrapper] {
+  @include material(var(--glass-raised), 24px);
+  @include blur;
+  color: var(--vp-c-text-1);
+}
+
+html body [command-dialog-mask] {
+  background: rgb(8 21 17 / 43%);
+}
+
+.Layout .blog-footer,
+.Layout .VPFooter {
+  border-top: 1px solid var(--glass-edge);
+  background: var(--glass-raised);
+  color: var(--vp-c-text-2);
+}
+
+.Layout .back-to-top .icon-wrapper,
+.Layout .blog-comment-wrapper .comment-btn-wrapper :is(.icon-wrapper, .icon-wrapper-text) {
+  @include material(var(--glass-raised), 100px);
+  @include blur;
+  color: var(--vp-c-text-1);
+}
+
+@media (min-width: 768px) and (max-width: 1160px) {
+  .VPNavBar .blog-search > .nav-search-btn-wait {
+    justify-content: center;
+    width: 42px;
+    padding: 0;
+  }
+
+  .VPNavBar .nav-search-btn-wait .metaKey {
+    display: none;
+  }
+}
+
+@media (max-width: 1160px) {
+  .VPNavBar .nav-search-btn-wait .search-tip {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 940px) {
+  .VPNavBar .VPNavBarMenuLink,
+  .VPNavBar .VPNavBarMenuGroup > .button {
+    padding-inline: 8px;
+  }
+
+  .VPNavBarTitle .title {
+    font-size: 12px;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 767px) {
+  html:root,
+  html:root[theme] {
+    --vp-nav-height: 62px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:root {
+    transition: none;
+  }
+
+  .VPNavBar *, .VPSidebar, .VPNavScreen, .VPNavScreen * {
+    transition-duration: 0s !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .liquid-optics {
+    display: none;
+  }
+
+  .VPNavBarMenu a.active,
+  .sugar-pager li.is-active {
+    border: 1px solid Highlight;
+  }
+}

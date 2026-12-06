@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { fileURLToPath } from 'node:url'
 
 // 导入主题的配置
 import { blogTheme } from './blog-theme'
@@ -7,6 +8,7 @@ import { createOpenGraphTags, SITE_ORIGIN } from './og'
 // 站点 origin，同时用于生成 canonical / sitemap 与 OG 标签的绝对地址
 // 部署到其它域名时用环境变量覆盖：SITE_ORIGIN=https://xxx.com
 const siteOrigin = SITE_ORIGIN
+const homeHero = fileURLToPath(new URL('./theme/components/HomeHero.vue', import.meta.url))
 
 // 如果使用 GitHub/Gitee Pages 等公共平台部署
 // 通常需要修改 base 路径，通常为“/仓库名/”
@@ -81,6 +83,10 @@ export default defineConfig({
     ],
   },
   vite: {
+    resolve: {
+      // Sugarat still owns the homepage article list and filters.
+      alias: { './BlogHomeBanner.vue': homeHero }
+    },
     css: {
       preprocessorOptions: {
         scss: {

@@ -1,0 +1,222 @@
+@use './materials' as glass;
+
+.Layout .VPLocalNav {
+  @include glass.blur;
+  border-block: 1px solid var(--glass-edge);
+  background: var(--glass-raised);
+}
+
+.Layout .VPSidebar {
+  background: var(--glass-raised);
+}
+
+.Layout .VPSidebar .curtain,
+.Layout .VPDoc .aside-curtain {
+  display: none;
+}
+
+.VPSidebar .nav {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-block: 8px 20px;
+}
+
+.article-sidebar-tools {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--glass-edge);
+}
+
+.article-sidebar-actions {
+  position: relative;
+  width: max-content;
+  max-width: 100%;
+}
+
+.article-sidebar-actions a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border-radius: 99px;
+  background: var(--glass-control-active);
+  color: var(--vp-c-text-1);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.article-sidebar-actions[data-liquid-rendered] a {
+  background: transparent;
+}
+
+.article-sidebar-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 12px;
+}
+
+.article-sidebar-tags a {
+  padding: 1px 8px;
+  font-size: 12px;
+  line-height: 22px;
+  overflow-wrap: anywhere;
+}
+
+.VPSidebar .recommend .card-header .title {
+  color: var(--vp-c-text-1);
+}
+
+.VPSidebar .nav > .group:has(.VPSidebarItem):not(:has(.text:not(:empty), a, button)) {
+  display: none;
+}
+
+.VPSidebar .recommend .recommend-container {
+  margin-top: 12px;
+}
+
+.VPSidebar .recommend-container li .num {
+  display: none;
+}
+
+.VPSidebar .recommend-container li .des {
+  flex: 1;
+  min-width: 0;
+}
+
+.VPSidebar .recommend-container li .title {
+  display: -webkit-box;
+  overflow: hidden;
+  padding: 6px 8px;
+  border-radius: 9px;
+  text-overflow: clip;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.VPSidebar .recommend-container li .title:is(:hover, .current) {
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+}
+
+.VPSidebar .recommend-container li .suffix {
+  margin-left: 8px;
+}
+
+.Layout .VPDoc .aside-content {
+  min-height: 0;
+  padding-bottom: 0;
+}
+
+.VPDoc .VPDocAside {
+  @include glass.material(var(--glass-raised), 18px);
+  padding: 14px;
+}
+
+.VPDocAsideOutline .content {
+  border-left-color: var(--glass-edge);
+}
+
+.VPDocOutlineItem li a {
+  border-radius: 6px;
+}
+
+.VPDoc .VPDocOutlineItem .outline-link.active {
+  color: var(--vp-c-brand-1);
+  font-weight: 500;
+}
+
+.VPDoc .vp-doc {
+  color: var(--vp-c-text-1);
+}
+
+.VPDoc .vp-doc .custom-block,
+.VPDoc .pager-link {
+  border-radius: 16px;
+}
+
+.VPDoc .vp-doc .custom-block.tip {
+  border-color: var(--glass-edge);
+  background: var(--glass-surface);
+}
+
+.VPDoc .meta-des {
+  color: var(--vp-c-text-2);
+}
+
+.VPDoc .content-container {
+  padding: clamp(14px, 2.3vw, 34px);
+  border: 1px solid var(--glass-edge);
+  border-radius: clamp(18px, 3vw, 30px);
+  background: color-mix(in srgb, var(--vp-c-bg) 76%, transparent);
+}
+
+@media (min-width: 960px) {
+  .Layout .VPContent.has-sidebar {
+    margin-top: 0 !important;
+  }
+
+  .Layout .VPSidebar {
+    @include glass.material(var(--glass-raised), 22px);
+    top: calc(var(--vp-nav-height) + 18px);
+    bottom: auto;
+    left: max(18px, calc((100vw - var(--vp-layout-max-width) + 36px) / 2));
+    width: calc(var(--vp-sidebar-width) - 26px);
+    height: auto;
+    max-height: calc(100vh - var(--vp-nav-height) - 44px);
+    padding: 14px;
+  }
+
+  .Layout .VPDoc {
+    padding-top: 18px;
+  }
+
+  .Layout .VPDoc .content {
+    padding-inline: clamp(4px, 2vw, 30px);
+  }
+}
+
+@media (min-width: 1280px) {
+  .Layout .VPDoc .aside {
+    min-width: 190px;
+    max-width: 225px;
+    padding-left: 16px;
+  }
+
+  .Layout .VPDoc .aside-container {
+    top: calc(var(--vp-nav-height) + 18px);
+    width: min(15vw, 208px);
+    height: auto;
+    max-height: calc(100vh - var(--vp-nav-height) - 44px);
+    padding-top: 0;
+  }
+
+  .Layout .VPDoc.has-aside .content {
+    min-width: 0;
+  }
+
+  .Layout .VPDoc.has-aside .content-container {
+    max-width: 790px;
+  }
+}
+
+@media (max-width: 959px) {
+  .Layout .VPSidebar {
+    border-right: 1px solid var(--glass-edge);
+  }
+
+  .Layout .VPDoc {
+    padding-inline: var(--glass-gutter);
+  }
+}
+
+@media (max-width: 599px) {
+  .VPDoc .content-container {
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+}

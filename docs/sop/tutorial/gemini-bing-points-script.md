@@ -12,7 +12,7 @@ tags:
 sidebar: true
 readingTime: true
 hiddenCover: true
-cover: url
+cover: false
 sticky: 0
 hidden: false
 recommend: true

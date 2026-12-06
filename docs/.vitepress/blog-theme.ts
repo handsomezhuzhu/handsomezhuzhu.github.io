@@ -20,9 +20,18 @@ const blogTheme = getThemeConfig({
   // 开启RSS支持
   RSS,
 
-  // 搜索
-  // 默认开启pagefind离线的全文搜索支持（如使用其它的可以设置为false）
-  // search: false,
+  search: {
+    btnPlaceholder: '搜索',
+    placeholder: '搜索文章',
+    emptyText: '没有找到相关文章',
+    loadingText: '搜索中…',
+    heading: '找到 {{searchResult}} 条结果',
+    toSelect: '打开',
+    toNavigate: '切换结果',
+    toClose: '关闭',
+    resetSearch: '清空搜索',
+    displayDetailedList: '切换结果详情'
+  },
 
   // 默认开启 markdown 图表支持（会增加一定的构建耗时）
   mermaid: true,
@@ -50,7 +59,7 @@ const blogTheme = getThemeConfig({
   },
 
   // 主题色修改
-  themeColor: 'el-blue',
+  themeColor: 'vp-green',
 
   // 文章默认作者
   author: 'SIMON',
