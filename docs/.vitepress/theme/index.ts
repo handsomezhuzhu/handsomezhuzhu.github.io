@@ -1,6 +1,7 @@
 import BlogTheme from '@sugarat/theme'
 import { defineComponent, h } from 'vue'
 import BackgroundSlider from './components/BackgroundSlider.vue'
+import PostQuantumTlsFooter from './components/PostQuantumTlsFooter.vue'
 import { useAppearanceTransition } from './useAppearanceTransition'
 import { useResponsivePagination } from './useResponsivePagination'
 
@@ -17,7 +18,7 @@ export default {
       useAppearanceTransition()
       useResponsivePagination()
       return () => h(BlogTheme.Layout, null, {
-        'layout-bottom': () => h(BackgroundSlider)
+        'layout-bottom': () => [h(BackgroundSlider), h(PostQuantumTlsFooter)]
       })
     }
   }),
