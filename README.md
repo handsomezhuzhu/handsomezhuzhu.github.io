@@ -97,16 +97,18 @@ export default defineConfig({
 
 ## 阿里云 ESA 部署
 
-为了在阿里云 ESA（函数与 Pages）中完成一键部署，项目根目录新增了 `esa.json` 配置文件，内容包含安装命令、构建命令、输出目录及 Node.js 版本要求。ESA 会自动读取这些信息完成依赖安装和静态产物构建，无需额外脚本：
+ESA（函数与 Pages）会读取仓库根目录的 `esa.jsonc`，并把它作为构建配置的唯一来源（优先级高于控制台）。本项目是纯静态的 VitePress 站点，构建产物在 `docs/.vitepress/dist`，需要在这里显式指定静态资源目录，否则 ESA 构建完成后会报 `Both assets and function js file are not found`：
 
-```json
+```jsonc
 {
   "installCommand": "npm install",
   "buildCommand": "npm run build",
-  "outputDirectory": "docs/.vitepress/dist",
-  "nodeVersion": "18.20.4"
+  "assets": {
+    "directory": "./docs/.vitepress/dist",
+    "notFoundStrategy": "404Page"
+  }
 }
 ```
 
-如果后续需要调整构建流程，只需按需修改对应字段即可。
+`notFoundStrategy` 设为 `404Page`：VitePress 是多页静态站点，未匹配的路径返回构建出的 `404.html` 和 404 状态码。如需调整构建流程，修改对应字段并推送到仓库即可。
 
