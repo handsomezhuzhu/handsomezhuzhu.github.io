@@ -6,19 +6,19 @@ date: 2026-08-26 21:40:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">Multi-store management, cross-border browsers and independent stores: why I pick Tencent Cloud Lighthouse, and what a $1.68/month starter actually gets you.</span>
 '
-tags:
-  - Tencent Cloud
-  - Lighthouse
-  - Cross-Border
-  - Ads
+# tags:
+#   - Tencent Cloud
+#   - Lighthouse
+#   - Cross-Border
+#   - Ads
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/rhino-cover.png
 sticky: 0
-hidden: false
-recommend: true
-publish: true
+hidden: true
+recommend: false
+publish: false
 ---
 
 # Lighthouse for Cross-Border Sellers

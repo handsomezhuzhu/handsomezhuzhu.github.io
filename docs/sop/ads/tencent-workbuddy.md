@@ -6,20 +6,20 @@ date: 2026-11-30 20:30:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">An honest look at when an AI office workbench actually saves time, and how the WorkBuddy + TokenHub + COS bundle fits a small international team.</span>
 '
-tags:
-  - Tencent Cloud
-  - WorkBuddy
-  - AI
-  - AI Office
-  - Ads
+# tags:
+#   - Tencent Cloud
+#   - WorkBuddy
+#   - AI
+#   - AI Office
+#   - Ads
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/wb-01.jpg
 sticky: 0
-hidden: false
-recommend: true
-publish: true
+hidden: true
+recommend: false
+publish: false
 ---
 
 # WorkBuddy and TokenHub: When AI Office Is Worth Paying For

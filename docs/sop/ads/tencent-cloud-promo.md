@@ -6,19 +6,19 @@ date: 2026-06-23 19:10:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">New-user Lighthouse from $1.68/month, 9th-gen AMD servers, $610 in coupons: how I would spend a first budget on Tencent Cloud International.</span>
 '
-tags:
-  - Tencent Cloud
-  - Cloud Server
-  - Promotion
-  - Ads
+# tags:
+#   - Tencent Cloud
+#   - Cloud Server
+#   - Promotion
+#   - Ads
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/cps-cover.png
 sticky: 0
-hidden: false
-recommend: true
-publish: true
+hidden: true
+recommend: false
+publish: false
 ---
 
 # Tencent Cloud Promotion Center

@@ -1,24 +1,24 @@
 ---
 lang: en
 title: Tencent Cloud Deals Hub - Servers, Cross-Border, AI Office and Global Links
-top: 3
+top: 0
 date: 2026-09-17 20:15:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">Every Tencent Cloud International promotion link I currently use, in one page: Lighthouse servers from $1.68/mo, CVM, EdgeOne, COS, WorkBuddy and TokenHub.</span>
 '
-tags:
-  - Tencent Cloud
-  - Cloud Server
-  - Cross-Border
-  - Ads
+# tags:
+#   - Tencent Cloud
+#   - Cloud Server
+#   - Cross-Border
+#   - Ads
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/cps-cover.png
-sticky: 75
-hidden: false
-recommend: true
-publish: true
+sticky: 0
+hidden: true
+recommend: false
+publish: false
 ---
 
 # Tencent Cloud Deals Hub
