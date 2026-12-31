@@ -1,23 +1,23 @@
 ---
 title: 腾讯云推广专场 - 云服务器、跨境出海、AI 办公与境外产品入口
-top: 3
+top: 0
 date: 2026-09-17 20:15:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">腾讯云国内站、国际站优惠入口合集：云服务器、数据库、COS、CDN、Lighthouse 跨境出海、WorkBuddy AI 办公，以及免费课程和数据库安全课。</span>
 '
-tags:
-  - 腾讯云
-  - 云服务器
-  - 跨境电商
-  - 广告
+# tags:
+#   - 腾讯云
+#   - 云服务器
+#   - 跨境电商
+#   - 广告
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/cps-cover.png
-sticky: 75
-hidden: false
-recommend: true
-publish: true
+sticky: 0
+hidden: true
+recommend: false
+publish: false
 ---
 
 # 腾讯云推广专场

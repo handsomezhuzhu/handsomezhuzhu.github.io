@@ -1,24 +1,24 @@
 ---
 title: 腾讯云 WorkBuddy - 把 AI 办公真正落到日常里的那一个
-top: 4
+top: 0
 date: 2026-11-30 19:10:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">一个抵触过 WorkBuddy 的程序员，为什么最后还是把它留在了桌面上：打通腾讯生态、150+ 专家团、团队旗舰版 198 元/月起。</span>
 '
-tags:
-  - 腾讯云
-  - WorkBuddy
-  - AI
-  - AI办公
-  - 广告
+# tags:
+#   - 腾讯云
+#   - WorkBuddy
+#   - AI
+#   - AI办公
+#   - 广告
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/wb-01.jpg
 sticky: 0
-hidden: false
-recommend: true
-publish: true
+hidden: true
+recommend: false
+publish: false
 ---
 
 # 腾讯云 WorkBuddy：把 AI 办公真正落到日常里的那一个

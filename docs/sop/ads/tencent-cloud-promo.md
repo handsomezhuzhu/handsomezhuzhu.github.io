@@ -5,20 +5,20 @@ date: 2026-05-12 20:30:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">轻量 99 元/年起、3 年低至 2 折、4580 元代金券，附上我自己踩过坑之后的选购顺序，以及两个值得看的免费课程。</span>
 '
-tags:
-  - 腾讯云
-  - 云服务器
-  - 数据库
-  - COS
-  - 广告
+# tags:
+#   - 腾讯云
+#   - 云服务器
+#   - 数据库
+#   - COS
+#   - 广告
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/cps-cover.png
 sticky: 0
-hidden: false
-recommend: true
-publish: true
+hidden: true
+recommend: false
+publish: false
 ---
 
 # 腾讯云特惠季怎么买最不亏

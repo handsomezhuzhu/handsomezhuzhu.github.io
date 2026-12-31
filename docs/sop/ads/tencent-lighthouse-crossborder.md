@@ -5,20 +5,20 @@ date: 2026-08-26 21:40:00
 descriptionHTML: '
 <span style="color:var(--description-font-color);">多店铺管理、跨境浏览器、独立站到底该买什么机器？聊聊为什么我最后选腾讯云 Lighthouse 跨境电商专区，以及最低 23.8 元的套餐能干什么。</span>
 '
-tags:
-  - 腾讯云
-  - Lighthouse
-  - 跨境电商
-  - 独立站
-  - 广告
+# tags:
+#   - 腾讯云
+#   - Lighthouse
+#   - 跨境电商
+#   - 独立站
+#   - 广告
 sidebar: true
 readingTime: true
 hiddenCover: false
 cover: /15/rhino-cover.png
 sticky: 0
-hidden: false
-recommend: true
-publish: true
+hidden: true
+recommend: false
+publish: false
 ---
 
 # 做跨境电商，独立 IP 和地域比配置更重要
